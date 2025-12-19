@@ -53,7 +53,11 @@ Typical outputs include:
 - Excel workbooks by OECM and by indicator
 - Figures per OECM and per indicator
 
-## Authors and maintainers
+## Authors 
+
+WCMC. World Conservation Monitoring Centre.
+
+## Maintainers
 
 - Henry M. García-Diego (Instituto de Investigación de Recursos Biológicos Alexander von Humboldt — IAvH)
 - Elkin A. Noguera Urbano (Instituto de Investigación de Recursos Biológicos Alexander von Humboldt — IAvH)
@@ -61,7 +65,8 @@ Typical outputs include:
 ## Acknowledgements
 
 - UNDP/PNUD (2025), *Priorizando la Naturaleza* methodological framework.
-- UNEP-WCMC / Protected Planet (WDPA–WDOECM) reporting context and reference datasets (accessed October 2025).
+- UNEP-WCMC (2020), *Manual de usuario para la base de datos mundial sobre áreas protegidas y base de datos mundial sobre otras medidas eficaces de conservación basa das en áreas*: 1.6. UNEP-WCMC.
+- Protected Planet (WDPA–WDOECM) reporting context and reference datasets (accessed October 2025).
 - IUCN (2019) OECM guidance.
 
 ## Licence and citation
