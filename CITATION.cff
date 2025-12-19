@@ -1,0 +1,67 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata from this file."
+title: "OECM evaluation pipeline (Colombia)"
+type: software
+
+authors:
+  - family-names: "García-Diego"
+    given-names: "Henry M."
+    affiliation: "Instituto de Investigación de Recursos Biológicos Alexander von Humboldt (IAvH)"
+  - family-names: "Noguera Urbano"
+    given-names: "Elkin A."
+    affiliation: "Instituto de Investigación de Recursos Biológicos Alexander von Humboldt (IAvH)"
+
+repository-code: "https://github.com/hmg8906/oecm-evaluation-colombia"
+url: "https://github.com/hmg8906/oecm-evaluation-colombia"
+homepage: "https://github.com/hmg8906/oecm-evaluation-colombia"
+
+version: "0.1.0"
+date-released: "2025-12-19"
+license: "MIT"
+
+keywords:
+  - OECM
+  - OMEC
+  - Colombia
+  - biodiversity
+  - spatial analysis
+  - R
+  - exactextractr
+
+abstract: >
+  R pipeline for the baseline evaluation of candidate OECMs in Colombia, following the
+  methodological framework used in the 'Priorizando la Naturaleza' project (UNDP/PNUD) and
+  aligned with CBD/IUCN guidance and the OECM reporting context supported by UNEP-WCMC.
+
+references:
+  - type: report
+    authors:
+      - name: "IUCN"
+    title: "Orientaciones para la aplicación de las otras medidas efectivas de conservación basadas en áreas (OMEC)"
+    year: 2019
+    publisher: "IUCN"
+    doi: "10.2305/IUCN.CH.2019.PATRS.3.es"
+
+  - type: report
+    authors:
+      - name: "Ministerio de Ambiente y Desarrollo Sostenible – MADS"
+    title: "Procedimiento: Reporte de otras medidas efectivas de conservación basadas en áreas – OMEC"
+    year: 2020
+    publisher: "Sistema Integrado de Gestión MADSIG"
+    country: "Colombia"
+    city: "Bogotá"
+
+  - type: report
+    authors:
+      - name: "Programa de las Naciones Unidas para el Desarrollo – PNUD"
+    title: "Priorizando la Naturaleza: Evaluación preliminar de posibles OMEC en Colombia"
+    year: 2025
+    publisher: "PNUD"
+    country: "Colombia"
+    city: "Bogotá"
+
+  - type: website
+    authors:
+      - name: "UNEP-WCMC"
+    title: "Protected Planet"
+    url: "https://www.protectedplanet.net/"

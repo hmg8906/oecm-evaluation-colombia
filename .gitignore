@@ -1,0 +1,40 @@
+# R session files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Data and outputs (do not version)
+data/
+outputs/
+
+# Large GIS files (keep out unless explicitly intended)
+*.tif
+*.tiff
+*.img
+*.grd
+*.gri
+*.nc
+*.gpkg
+*.shp
+*.dbf
+*.shx
+*.cpg
+*.prj
+*.sbn
+*.sbx
+*.zip
+*.7z
+
+# Temporary files
+temp/
+tmp/
+*.log
+
+# Optional: renv (if you use it)
+renv/library/
+renv/python/
