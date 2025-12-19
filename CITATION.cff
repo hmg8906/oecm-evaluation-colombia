@@ -6,12 +6,6 @@ type: software
 authors:
   - name: "{UNEP World Conservation Monitoring Centre (UNEP-WCMC)}"
     affiliation: "UNEP-WCMC"
-  - family-names: "García-Diego"
-    given-names: "Henry M."
-    affiliation: "Instituto de Investigación de Recursos Biológicos Alexander von Humboldt (IAvH)"
-  - family-names: "Noguera Urbano"
-    given-names: "Elkin A."
-    affiliation: "Instituto de Investigación de Recursos Biológicos Alexander von Humboldt (IAvH)"
 
 repository-code: "https://github.com/hmg8906/oecm-evaluation-colombia"
 url: "https://github.com/hmg8906/oecm-evaluation-colombia"
