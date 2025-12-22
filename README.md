@@ -71,6 +71,6 @@ WCMC. World Conservation Monitoring Centre.
 
 ## Licence and citation
 
-- License: see `LICENSE`
-- Citation metadata: see `CITATION.cff`
+- License: see [LICENSE](LICENSE)
+- Citation metadata: see [CITATION.cff](CITATION.cff)
 
