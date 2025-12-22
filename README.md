@@ -59,8 +59,8 @@ WCMC. World Conservation Monitoring Centre.
 
 ## Maintainers
 
-- [Henry M. García-Diego] (https://github.com/hmg8906) (Instituto de Investigación de Recursos Biológicos Alexander von Humboldt — IAvH)
-- [Elkin A. Noguera Urbano] (https://github.com/elkalexno) (Instituto de Investigación de Recursos Biológicos Alexander von Humboldt — IAvH)
+- [Henry M. García-Diego](https://github.com/hmg8906) (Instituto de Investigación de Recursos Biológicos Alexander von Humboldt — IAvH)
+- [Elkin A. Noguera Urbano](https://github.com/elkalexno) (Instituto de Investigación de Recursos Biológicos Alexander von Humboldt — IAvH)
 
 ## Acknowledgements
 
